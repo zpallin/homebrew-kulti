@@ -5,20 +5,20 @@
 class Kulti < Formula
   desc "CLI tool for creating and managing k3s clusters on local hypervisors"
   homepage "https://zpallin.com/kulti"
-  version "0.3.5"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://gitlab.com/zpallin/kulti/-/releases/v0.3.5/downloads/kulti_0.3.5_darwin_amd64.tar.gz"
-      sha256 "71839b172762495881944ba74b670a769cfb6de8410bd89ee27d0980bffc6690"
+      url "https://gitlab.com/zpallin/kulti/-/releases/v0.4.0/downloads/kulti_0.4.0_darwin_amd64.tar.gz"
+      sha256 "437ff9984123746f7dbdf3e851d5c575a6b28cd2721ba5245a6d9acc3d98659c"
 
       define_method(:install) do
         bin.install "kulti"
       end
     end
     if Hardware::CPU.arm?
-      url "https://gitlab.com/zpallin/kulti/-/releases/v0.3.5/downloads/kulti_0.3.5_darwin_arm64.tar.gz"
-      sha256 "fd1fd04d316995a36969d993f7f2435984bf251009fc6c2ce7bf553360d0eb86"
+      url "https://gitlab.com/zpallin/kulti/-/releases/v0.4.0/downloads/kulti_0.4.0_darwin_arm64.tar.gz"
+      sha256 "734d293635b646371fab29c3201b50dc3f1643e179342c425fa2efaf6fa081e8"
 
       define_method(:install) do
         bin.install "kulti"
@@ -28,15 +28,15 @@ class Kulti < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://gitlab.com/zpallin/kulti/-/releases/v0.3.5/downloads/kulti_0.3.5_linux_amd64.tar.gz"
-      sha256 "6dc9f05447e3613d7de110952b61c45ddfb047abd6a49829542c3f3c5e286bbc"
+      url "https://gitlab.com/zpallin/kulti/-/releases/v0.4.0/downloads/kulti_0.4.0_linux_amd64.tar.gz"
+      sha256 "ce9aa42c5c1c59332ec2a6e45e8a2411ea36c912755998518e99b35dd3c68919"
       define_method(:install) do
         bin.install "kulti"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://gitlab.com/zpallin/kulti/-/releases/v0.3.5/downloads/kulti_0.3.5_linux_arm64.tar.gz"
-      sha256 "dae701332b82b99c2aec6538ce6ab77d2483d1d32affeba0bf7942d7d85b8c71"
+      url "https://gitlab.com/zpallin/kulti/-/releases/v0.4.0/downloads/kulti_0.4.0_linux_arm64.tar.gz"
+      sha256 "b34c000259e766380fb830a3f3fe62570702a1931b9894788eb723211ec06808"
       define_method(:install) do
         bin.install "kulti"
       end
